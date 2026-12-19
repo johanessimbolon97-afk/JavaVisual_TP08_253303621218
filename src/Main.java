@@ -12,7 +12,7 @@ public class Main {
 manager.addCharacter(new Character("Michell", CharacterType.WARRIOR, 5));
 manager.addCharacter(new Character("Gandalf", CharacterType.MAGE, 3));
 manager.addCharacter(new Character("Legolas", CharacterType.ARCHER, 4));
-// 2 Karakter Baru (Total 5)
+        // 2 Karakter Baru (Total 5)
 manager.addCharacter(new Character("Arwen", CharacterType.HEALER, 6));
 manager.addCharacter(new Character("Frodo", CharacterType.ARCHER, 2));
         // Uji coba tambah karakter baru untuk melihat perubahan statistik secara dinamis:
